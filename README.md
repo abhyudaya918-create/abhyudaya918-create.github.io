@@ -21,5 +21,3 @@ Open `index.html` in a browser, or serve the folder: `python3 -m http.server 800
 Repo name: `abhyudaya918-create.github.io` (public). Live address: `https://abhyudaya918-create.github.io/`. Upload the contents of this folder (not the folder itself), then turn on Settings > Pages > Deploy from a branch > main > / (root).
 After it is live, add the site in Google Search Console and submit `sitemap.xml`.
 
-## Still needed
-Portrait photo (`assets/img/portrait.jpg`), the Children Toy Foundation live prototype link, a deployed Iris dashboard link, FindIt repo or demo links.
